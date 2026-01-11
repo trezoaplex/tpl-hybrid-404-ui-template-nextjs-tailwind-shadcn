@@ -1,7 +1,7 @@
 import { TradeState } from './../../components/swapWrapper/swapWrapper';
 import useEscrowStore from "@/store/useEscrowStore";
-import { DasApiAsset } from "@metaplex-foundation/digital-asset-standard-api";
-import { captureV1, releaseV1 } from "@metaplex-foundation/mpl-hybrid";
+import { DasApiAsset } from "@trezoaplex-foundation/digital-asset-standard-api";
+import { captureV1, releaseV1 } from "@trezoaplex-foundation/tpl-hybrid";
 import fetchEscrowAssets from "../fetchEscrowAssets";
 import sendAndConfirmWalletAdapter from "../umi/sendAndConfirmWithWalletAdapter";
 import umiWithCurrentWalletAdapter from "../umi/umiWithCurrentWalletAdapter";

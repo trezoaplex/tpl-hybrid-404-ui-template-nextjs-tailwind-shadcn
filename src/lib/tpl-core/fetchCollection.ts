@@ -1,5 +1,5 @@
 import useUmiStore from "@/store/useUmiStore";
-import { fetchCollection as fetchCollectionV1 } from "@metaplex-foundation/mpl-core";
+import { fetchCollection as fetchCollectionV1 } from "@trezoaplex-foundation/tpl-core";
 
 const fetchCollection = async (collectionId: string) => {
   const umi = useUmiStore.getState().umi;

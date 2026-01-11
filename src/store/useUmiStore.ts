@@ -1,15 +1,15 @@
-import { dasApi } from "@metaplex-foundation/digital-asset-standard-api";
-import { mplTokenMetadata } from "@metaplex-foundation/mpl-token-metadata";
+import { dasApi } from "@trezoaplex-foundation/digital-asset-standard-api";
+import { tplTokenMetadata } from "@trezoaplex-foundation/tpl-token-metadata";
 import {
   Signer,
   Umi,
   createNoopSigner,
   publicKey,
   signerIdentity,
-} from "@metaplex-foundation/umi";
-import { createUmi } from "@metaplex-foundation/umi-bundle-defaults";
-import { createSignerFromWalletAdapter } from "@metaplex-foundation/umi-signer-wallet-adapters";
-import { WalletAdapter } from "@solana/wallet-adapter-base";
+} from "@trezoaplex-foundation/umi";
+import { createUmi } from "@trezoaplex-foundation/umi-bundle-defaults";
+import { createSignerFromWalletAdapter } from "@trezoaplex-foundation/umi-signer-wallet-adapters";
+import { WalletAdapter } from "@trezoa/wallet-adapter-base";
 import { create } from "zustand";
 
 interface UmiState {
@@ -26,7 +26,7 @@ const useUmiStore = create<UmiState>()((set) => ({
       )
     )
     .use(dasApi())
-    .use(mplTokenMetadata()),
+    .use(tplTokenMetadata()),
   signer: undefined,
   updateSigner: (signer) => {
     set(() => ({ signer: createSignerFromWalletAdapter(signer) }));

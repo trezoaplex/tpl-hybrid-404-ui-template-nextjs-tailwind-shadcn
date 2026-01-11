@@ -2,11 +2,11 @@
 
 import { toast } from "@/hooks/use-toast";
 import Spinner from "@/icons/spinner";
-import fetchEscrow from "@/lib/mpl-hybrid/fetchEscrow";
-import swap from "@/lib/mpl-hybrid/swap";
+import fetchEscrow from "@/lib/tpl-hybrid/fetchEscrow";
+import swap from "@/lib/tpl-hybrid/swap";
 import useEscrowStore from "@/store/useEscrowStore";
 import { ArrowsUpDownIcon } from "@heroicons/react/24/outline";
-import { DasApiAsset } from "@metaplex-foundation/digital-asset-standard-api";
+import { DasApiAsset } from "@trezoaplex-foundation/digital-asset-standard-api";
 import { useEffect, useState } from "react";
 import TokenBalance from "../tokenBalance";
 import { Button } from "../ui/button";

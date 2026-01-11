@@ -1,7 +1,7 @@
 "use client";
 
 import { toast } from "@/hooks/use-toast";
-import fetchEscrow from "@/lib/mpl-hybrid/fetchEscrow";
+import fetchEscrow from "@/lib/tpl-hybrid/fetchEscrow";
 import useEscrowStore from "@/store/useEscrowStore";
 import { useEffect } from "react";
 import { Card } from "../ui/card";

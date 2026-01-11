@@ -2,8 +2,8 @@ import useUmiStore from "@/store/useUmiStore";
 import {
   fetchToken,
   findAssociatedTokenPda,
-} from "@metaplex-foundation/mpl-toolbox";
-import { publicKey } from "@metaplex-foundation/umi";
+} from "@trezoaplex-foundation/tpl-toolbox";
+import { publicKey } from "@trezoaplex-foundation/umi";
 
 const fetchEscrowTokenBalance = async () => {
   const escrowAddress = process.env.NEXT_PUBLIC_ESCROW;

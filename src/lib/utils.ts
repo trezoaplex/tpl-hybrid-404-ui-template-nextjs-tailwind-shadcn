@@ -1,5 +1,5 @@
-import { Token } from "@metaplex-foundation/mpl-toolbox";
-import { publicKey } from "@metaplex-foundation/umi";
+import { Token } from "@trezoaplex-foundation/tpl-toolbox";
+import { publicKey } from "@trezoaplex-foundation/umi";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 
@@ -12,7 +12,7 @@ export function cn(...inputs: ClassValue[]) {
  * @param tokenAccountOrAmount - Either a Token object or raw bigint amount to format
  * @param decimals - Optional number of decimal places when passing raw bigint amount. Required when passing an amount.
  * @returns Formatted string with proper decimal places and thousands separators
- * @example
+ * @exatple
  * // Token account with 9 decimals and amount 1234567890
  * formatTokenAmount(tokenAccount) // Returns "1.234567890"
  * 

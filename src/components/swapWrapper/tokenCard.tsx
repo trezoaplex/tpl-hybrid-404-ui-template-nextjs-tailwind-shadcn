@@ -8,7 +8,7 @@ import { useEffect, useState } from "react";
 import { Card } from "../ui/card";
 import { Skeleton } from "../ui/skeleton";
 import { TradeState } from "./swapWrapper";
-import { set } from "@metaplex-foundation/umi/serializers";
+import { set } from "@trezoaplex-foundation/umi/serializers";
 import { formatTokenAmount } from "@/lib/utils";
 
 interface TokenCardProps {

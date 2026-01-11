@@ -1,6 +1,6 @@
 import {
     DasApiAsset
-} from "@metaplex-foundation/digital-asset-standard-api";
+} from "@trezoaplex-foundation/digital-asset-standard-api";
 import { Card } from "../ui/card";
 
 const NftGrid = ({ assets }: { assets: DasApiAsset[] }) => {

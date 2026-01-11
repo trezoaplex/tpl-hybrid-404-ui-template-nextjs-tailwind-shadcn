@@ -1,8 +1,8 @@
 import { toast } from "@/hooks/use-toast";
-import fetchEscrow from "@/lib/mpl-hybrid/fetchEscrow";
-import updateEscrow, { updateFormArgs } from "@/lib/mpl-hybrid/updateEscrow";
+import fetchEscrow from "@/lib/tpl-hybrid/fetchEscrow";
+import updateEscrow, { updateFormArgs } from "@/lib/tpl-hybrid/updateEscrow";
 import useEscrowStore from "@/store/useEscrowStore";
-import { EscrowV1 } from "@metaplex-foundation/mpl-hybrid";
+import { EscrowV1 } from "@trezoaplex-foundation/tpl-hybrid";
 import { useState } from "react";
 import { Button } from "../ui/button";
 import { Checkbox } from "../ui/checkbox";

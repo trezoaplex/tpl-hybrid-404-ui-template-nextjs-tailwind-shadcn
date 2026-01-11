@@ -1,6 +1,6 @@
-import { DasApiAsset } from "@metaplex-foundation/digital-asset-standard-api";
+import { DasApiAsset } from "@trezoaplex-foundation/digital-asset-standard-api";
 import useUmiStore from "@/store/useUmiStore";
-import { publicKey } from "@metaplex-foundation/umi";
+import { publicKey } from "@trezoaplex-foundation/umi";
 
 const fetchAsset = async (assetId: string): Promise<DasApiAsset> => {
   const umi = useUmiStore.getState().umi;

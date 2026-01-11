@@ -1,5 +1,5 @@
-import { DasApiAsset } from "@metaplex-foundation/digital-asset-standard-api";
-import { Token } from "@metaplex-foundation/mpl-toolbox";
+import { DasApiAsset } from "@trezoaplex-foundation/digital-asset-standard-api";
+import { Token } from "@trezoaplex-foundation/tpl-toolbox";
 import { create } from "zustand";
 
 interface TokenState {

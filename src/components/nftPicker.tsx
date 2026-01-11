@@ -10,7 +10,7 @@ import fetchUserAssets from "@/lib/fetchUserAssets";
 import {
   DasApiAsset,
   DasApiAssetList,
-} from "@metaplex-foundation/digital-asset-standard-api";
+} from "@trezoaplex-foundation/digital-asset-standard-api";
 import { useEffect, useState } from "react";
 import { Card } from "./ui/card";
 

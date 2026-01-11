@@ -1,17 +1,17 @@
 import {
   initEscrowV1,
-  MPL_HYBRID_PROGRAM_ID,
-} from "@metaplex-foundation/mpl-hybrid";
+  TPL_HYBRID_PROGRAM_ID,
+} from "@trezoaplex-foundation/tpl-hybrid";
 import {
   findAssociatedTokenPda,
   SPL_ASSOCIATED_TOKEN_PROGRAM_ID,
-} from "@metaplex-foundation/mpl-toolbox";
-import { publicKey, sol } from "@metaplex-foundation/umi";
+} from "@trezoaplex-foundation/tpl-toolbox";
+import { publicKey, sol } from "@trezoaplex-foundation/umi";
 import {
   base58,
   publicKey as publicKeySerializer,
   string,
-} from "@metaplex-foundation/umi/serializers";
+} from "@trezoaplex-foundation/umi/serializers";
 import umiWithCurrentWalletAdapter from "../umi/umiWithCurrentWalletAdapter";
 import sendAndConfirmWalletAdapter from "../umi/sendAndConfirmWithWalletAdapter";
 
@@ -64,7 +64,7 @@ const createEscrow = async (createEscrowArgs: CreateEscrowArgs) => {
 
   const rerollEnabled = createEscrowArgs.reroll ? 1 : 0;
 
-  const escrowAddress = umi.eddsa.findPda(MPL_HYBRID_PROGRAM_ID, [
+  const escrowAddress = umi.eddsa.findPda(TPL_HYBRID_PROGRAM_ID, [
     string({ size: "variable" }).serialize("escrow"),
     publicKeySerializer().serialize(collectionAddress),
   ]);

@@ -1,6 +1,6 @@
 import useUmiStore from "@/store/useUmiStore";
-import { fetchEscrowV1 } from "@metaplex-foundation/mpl-hybrid";
-import { publicKey } from "@metaplex-foundation/umi";
+import { fetchEscrowV1 } from "@trezoaplex-foundation/tpl-hybrid";
+import { publicKey } from "@trezoaplex-foundation/umi";
 
 const fetchEscrow = () => {
   const umi = useUmiStore.getState().umi;

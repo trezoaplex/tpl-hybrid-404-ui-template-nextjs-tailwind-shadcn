@@ -2,8 +2,8 @@ import useUmiStore from "@/store/useUmiStore";
 import {
   fetchToken,
   findAssociatedTokenPda,
-} from "@metaplex-foundation/mpl-toolbox";
-import { publicKey } from "@metaplex-foundation/umi";
+} from "@trezoaplex-foundation/tpl-toolbox";
+import { publicKey } from "@trezoaplex-foundation/umi";
 
 const fetchTokenBalance = async (tokenAddress: string, owner: string) => {
   const umi = useUmiStore.getState().umi;

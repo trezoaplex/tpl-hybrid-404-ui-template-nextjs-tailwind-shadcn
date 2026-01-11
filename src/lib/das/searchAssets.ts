@@ -1,7 +1,7 @@
 import useUmiStore from "@/store/useUmiStore";
 import {
   DasApiAssetList
-} from "@metaplex-foundation/digital-asset-standard-api";
+} from "@trezoaplex-foundation/digital-asset-standard-api";
 
 interface SearchAssetArgs {
   owner: string;

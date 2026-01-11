@@ -1,7 +1,7 @@
 import fetchTokenBalance from "@/lib/fetchTokenBalance";
-import fetchMetadataByMint from "@/lib/mpl-token-metadata/fetchMetadataByMint";
-import { JsonMetadata } from "@metaplex-foundation/mpl-token-metadata";
-import { Token } from "@metaplex-foundation/mpl-toolbox";
+import fetchMetadataByMint from "@/lib/tpl-token-metadata/fetchMetadataByMint";
+import { JsonMetadata } from "@trezoaplex-foundation/tpl-token-metadata";
+import { Token } from "@trezoaplex-foundation/tpl-toolbox";
 import { Metadata } from "next";
 import { useEffect, useState } from "react";
 import { Card } from "../ui/card";

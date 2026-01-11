@@ -1,6 +1,6 @@
 import { shortenAddress } from "@/lib/utils";
 import useEscrowStore from "@/store/useEscrowStore";
-import { EscrowV1 } from "@metaplex-foundation/mpl-hybrid";
+import { EscrowV1 } from "@trezoaplex-foundation/tpl-hybrid";
 import UpdateEscrowForm from "../forms/updateEscrowForm";
 import { Card } from "../ui/card";
 import { NO_REROLL_PATH } from "@/lib/constants";

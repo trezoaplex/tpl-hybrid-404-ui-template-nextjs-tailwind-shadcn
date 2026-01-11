@@ -1,4 +1,4 @@
-import { DasApiAsset } from "@metaplex-foundation/digital-asset-standard-api";
+import { DasApiAsset } from "@trezoaplex-foundation/digital-asset-standard-api";
 import NftPicker from "../nftPicker";
 import { Card } from "../ui/card";
 import CollectionImg from "@/assets/images/collectionImage.jpg";

@@ -3,8 +3,8 @@ import {
   fetchJsonMetadata,
   fetchMetadataFromSeeds,
   Metadata,
-} from "@metaplex-foundation/mpl-token-metadata";
-import { publicKey } from "@metaplex-foundation/umi";
+} from "@trezoaplex-foundation/tpl-token-metadata";
+import { publicKey } from "@trezoaplex-foundation/umi";
 
 const fetchMetadataByMint = async (mint: string) => {
   const umi = useUmiStore.getState().umi;

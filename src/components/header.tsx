@@ -2,11 +2,11 @@
 
 import dynamic from "next/dynamic";
 import ThemeSwitcher from "./themeSwitcher";
-import MetaplexLogo from "@/assets/logos/metaplex-logo.png";
+import TrezoaplexLogo from "@/assets/logos/metaplex-logo.png";
 
 const WalletMultiButtonDynamic = dynamic(
   async () =>
-    (await import("@solana/wallet-adapter-react-ui")).WalletMultiButton,
+    (await import("@trezoa/wallet-adapter-react-ui")).WalletMultiButton,
   { ssr: false }
 );
 
@@ -18,7 +18,7 @@ const Header = () => {
           className="relative z-[-1] flex place-items-center h-8"
           style={{ filter: "invert(var(--invert-value))" }}
         >
-          <img className="h-8" src={MetaplexLogo.src} alt="<Metaplex Logo" />
+          <img className="h-8" src={TrezoaplexLogo.src} alt="<Trezoaplex Logo" />
           <div className="text-muted-foreground">Hybrid 404</div>
         </div>
       </div>
