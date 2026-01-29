@@ -2,7 +2,7 @@
 
 import dynamic from "next/dynamic";
 import ThemeSwitcher from "./themeSwitcher";
-import TrezoaplexLogo from "@/assets/logos/metaplex-logo.png";
+import TrezoaplexLogo from "@/assets/logos/trezoaplex-logo.png";
 
 const WalletMultiButtonDynamic = dynamic(
   async () =>

@@ -6,7 +6,7 @@ import {
   findAssociatedTokenPda,
   SPL_ASSOCIATED_TOKEN_PROGRAM_ID,
 } from "@trezoaplex-foundation/tpl-toolbox";
-import { publicKey, sol } from "@trezoaplex-foundation/umi";
+import { publicKey, trz } from "@trezoaplex-foundation/umi";
 import {
   base58,
   publicKey as publicKeySerializer,
@@ -93,7 +93,7 @@ const createEscrow = async (createEscrowArgs: CreateEscrowArgs) => {
     // Fee amount to pay when swapping to NFTs
     feeAmount: swapToNftTokenFee,
     // Optional additional fee to pay when swapping to NFTs
-    solFeeAmount: sol(0.5).basisPoints,
+    solFeeAmount: trz(0.5).basisPoints,
     // Reroll metadata on swap 0 = true, 1 = false
     path: rerollEnabled,
     // Associated Token Program ID
